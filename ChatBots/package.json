@@ -1,0 +1,12 @@
+{
+  "name": "chatbots",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node Script.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "readline-sync": "^1.4.10"
+  }
+}

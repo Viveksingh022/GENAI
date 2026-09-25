@@ -1,0 +1,21 @@
+{
+  "name": "genai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "LLM.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.45.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@google/generative-ai": "^0.24.1",
+    "readline-sync": "^1.4.10"
+  },
+  "keywords": []
+}
